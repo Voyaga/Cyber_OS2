@@ -1,0 +1,43 @@
+<!-- Filename: index.html -->
+<!-- Placement: replace entire file -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>NeoOS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Global styles -->
+  <link rel="stylesheet" href="./styles/neoos.css" />
+</head>
+<body>
+  <div id="boot">NEOOS ядро
+initializing…</div>
+
+  <div id="desktop"></div>
+
+  <div id="taskbar">
+    <div class="taskbar-left">
+      <div class="taskbar-activities">Activities</div>
+    </div>
+
+    <div class="taskbar-center"></div>
+
+    <div class="taskbar-right">
+      <div class="taskbar-tray">
+        <div id="tray-net" class="tray-icon" title="Network">NET</div>
+        <div id="tray-power" class="tray-icon" title="Power">PWR</div>
+        <div id="tray-vex" class="tray-icon" title="Vex">VEX</div>
+        <div class="taskbar-sep"></div>
+        <div class="taskbar-clock"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="terminal" hidden></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
